@@ -2,10 +2,11 @@ body{
     background-color: maroon;
 }
 
-
-
-
-
+#tourist{
+    height: 500px;
+    width: 575px;
+    margin-left: 50px;
+}
 
 h1{
     text-align: center;
